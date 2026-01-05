@@ -1,0 +1,48 @@
+{
+  "clientes" : [ {
+    "id" : 1,
+    "nombre" : "Roberto Izquierdo",
+    "email" : "roberto@gmail.com",
+    "detalle" : null,
+    "pedidos" : [ ]
+  }, {
+    "id" : 2,
+    "nombre" : "Andrea Rodriguez",
+    "email" : "andrea@gmail.com",
+    "detalle" : null,
+    "pedidos" : [ ]
+  }, {
+    "id" : 3,
+    "nombre" : "Delia Moya",
+    "email" : "deliamoya@gmail.com",
+    "detalle" : null,
+    "pedidos" : [ ]
+  } ],
+  "detallesCliente" : [ {
+    "id" : 3,
+    "direccion" : "Calle Norte",
+    "telefono" : "666666666",
+    "notas" : "Buen press banca"
+  } ],
+  "productos" : [ {
+    "id" : 1,
+    "nombre" : "Camiseta",
+    "precio" : 12.0
+  } ],
+  "pedidos" : [ ],
+  "detallesPedido" : [ ],
+  "comerciales" : [ {
+    "id" : 1,
+    "nombre" : "Bryan",
+    "email" : "bryan@sueltameelbolso.com",
+    "telefono" : "666666667",
+    "zona" : "Omnipotente"
+  } ],
+  "repartidores" : [ {
+    "id" : 1,
+    "nombre" : "Juan Carlos",
+    "email" : "jc@gmail.com",
+    "telefono" : "781890212",
+    "zonaReparto" : "Madrizzz"
+  } ]
+}
